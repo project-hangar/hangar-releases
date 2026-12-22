@@ -1,8 +1,8 @@
 {
   "app": "run-coach",
-  "versionCode": 136,
-  "versionName": "1.136",
-  "notes": "Improve run tile contrast for dark backgrounds",
-  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v136/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v136/LazyTechRunner-watch.apk"
+  "versionCode": 138,
+  "versionName": "1.138",
+  "notes": "Add routes tile illustration",
+  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v138/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v138/LazyTechRunner-watch.apk"
 }
