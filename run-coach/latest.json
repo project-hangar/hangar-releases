@@ -1,8 +1,8 @@
 {
   "app": "run-coach",
-  "versionCode": 135,
-  "versionName": "1.135",
-  "notes": "Move run tile speed lines away from shoe",
-  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v135/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v135/LazyTechRunner-watch.apk"
+  "versionCode": 136,
+  "versionName": "1.136",
+  "notes": "Improve run tile contrast for dark backgrounds",
+  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v136/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v136/LazyTechRunner-watch.apk"
 }
