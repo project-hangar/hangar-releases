@@ -1,8 +1,8 @@
 {
   "app": "run-coach",
-  "versionCode": 147,
-  "versionName": "1.147",
-  "notes": "Icon: runner only; shorter tile subtitles",
-  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v147/LazyTechRunner-phone.apk",
-  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v147/LazyTechRunner-watch.apk"
+  "versionCode": 148,
+  "versionName": "1.148",
+  "notes": "Food: keep the photo when Android restarts the app behind the camera; exact grams everywhere",
+  "phoneApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v148/LazyTechRunner-phone.apk",
+  "watchApk": "https://github.com/project-hangar/hangar-releases/releases/download/run-coach-v148/LazyTechRunner-watch.apk"
 }
